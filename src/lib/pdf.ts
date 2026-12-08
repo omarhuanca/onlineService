@@ -231,9 +231,10 @@ export async function buildPdf(data: FormData): Promise<Uint8Array> {
   fit(clean(`${LUGAR}, ${formatDateEs(data.fecha)}`), cx(2) + PAD, y, BODY, cx(5) - cx(2) - 2 * PAD)
 
   const leftW = cx(5) - L - 2 * PAD - 6
-  y = para('FORMULARIO DE USO GRATUITO', L + PAD, y + 34, BODY, leftW)
-  y = para('Amparado en el Art. 24 de la Constitución Política del Estado Plurinacional de Bolivia)', L + PAD, y + 6, BODY, leftW)
-  para('Ap. Con resolución Administrativa N.º 5612011', L + PAD, y + 6, BODY, leftW)
+  para(
+    'Amparado en el Art. 24 de la Constitución Política del Estado Plurinacional de Bolivia) Ap. Con resolución Administrativa N.º 5612011',
+    L + PAD, y + 34, BODY, leftW,
+  )
 
   return pdf.save()
 }

@@ -23,6 +23,8 @@ Formulario web para que ciudadanos llenen el **FORM. DDRR DJ 003** (Declaración
 
 - 2026-12-08 (Omar): toda la letra del PDF sube 2 pt (texto 10 → 12 pt, títulos 12 → 14 pt). Ya no cabe en las posiciones medidas del original: `pdf.ts` maqueta de arriba abajo con un cursor sobre la misma rejilla de 8 columnas, con márgenes de 42 pt. Se mantienen los textos, las cajas y el orden del original.
 
+- 2026-12-08 (Omar): se quita del PDF el texto «FORMULARIO DE USO GRATUITO» (pie, a la izquierda).
+
 - 2026-12-03 (Omar): el archivo se llama `<matrícula>_<fecha>.pdf` (ej. `3.01.0.23.1234567_2026-12-03.pdf`) para distinguir descargas.
 
 ## Estructura
