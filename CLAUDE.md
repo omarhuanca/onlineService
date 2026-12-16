@@ -26,6 +26,7 @@ Formulario web para que ciudadanos llenen el **FORM. DDRR DJ 003** (Declaración
 - 2026-12-08 (Omar): se quita del PDF el texto «FORMULARIO DE USO GRATUITO» (pie, a la izquierda).
 
 - 2026-12-03 (Omar): el archivo se llama `<matrícula>_<fecha>.pdf` (ej. `3.01.0.23.1234567_2026-12-03.pdf`) para distinguir descargas.
+- 2026-12-16 (Omar): sobre el formulario (fuera del `<form>`, no en el PDF) se muestran los requisitos y precio básico de Folio real (166 Bs) e Información rápida (136 Bs); datos en `REQUISITOS` de `form.ts`.
 
 ## Estructura
 - `src/lib/form.ts`: modelo, servicios, validación.
