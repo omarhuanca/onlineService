@@ -6,6 +6,27 @@ export const SERVICES = [
   { key: 'informeRapido', label: 'Informe rápido', help: 'Resumen breve de la situación del inmueble.' },
 ] as const
 
+/** Requisitos y precio básico que se muestran sobre el formulario (no van en el PDF). */
+export const REQUISITOS = [
+  {
+    titulo: 'Folio real',
+    precio: 166,
+    items: [
+      'Dos copias de cédula de identidad.',
+      'Dos copias de folio antiguo y/o testimonio de compra venta.',
+      'Luego de llenar el formulario de abajo, imprimir dos ejemplares.',
+    ],
+  },
+  {
+    titulo: 'Información rápida',
+    precio: 136,
+    items: [
+      'Dos copias de cédula de identidad.',
+      'Luego de llenar el formulario de abajo, imprimir dos ejemplares.',
+    ],
+  },
+] as const
+
 export const LUGAR = 'Cochabamba'
 
 // Formato de matrícula: 3.##.#.##.####### (el "3." es fijo; el usuario escribe 12 dígitos).

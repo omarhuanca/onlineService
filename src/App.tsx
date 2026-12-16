@@ -1,5 +1,5 @@
 import { lazy, Suspense, useCallback, useState, type FormEvent } from 'react'
-import { LUGAR, MATRICULA_FORMAT, MATRICULA_PREFIX, formatMatricula, matriculaBody, SERVICES, emptyForm, todayISO, validate, type Errors, type FormData } from './lib/form'
+import { LUGAR, MATRICULA_FORMAT, MATRICULA_PREFIX, formatMatricula, matriculaBody, REQUISITOS, SERVICES, emptyForm, todayISO, validate, type Errors, type FormData } from './lib/form'
 import './App.css'
 
 const Preview = lazy(() => import('./Preview'))
@@ -54,6 +54,21 @@ export default function App() {
         <p className="req-note"><span className="req">*</span> Campo obligatorio</p>
         <p className="note">Llena tus datos, descarga el PDF, imprímelo y fírmalo. Tus datos no se guardan ni salen de tu dispositivo.</p>
       </header>
+
+      <aside className="reqs" aria-labelledby="reqs-title">
+        <h2 id="reqs-title">Requisitos</h2>
+        <div className="reqs-grid">
+          {REQUISITOS.map((r) => (
+            <article className="req-card" key={r.titulo}>
+              <h3>{r.titulo}</h3>
+              <p className="price">Precio básico <strong>{r.precio} Bs</strong> <small>(sube según la cantidad de hojas)</small></p>
+              <ol>
+                {r.items.map((it) => <li key={it}>{it}</li>)}
+              </ol>
+            </article>
+          ))}
+        </div>
+      </aside>
 
       <form onSubmit={onSubmit} noValidate>
         <section>
